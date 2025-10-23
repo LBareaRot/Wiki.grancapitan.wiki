@@ -3,7 +3,7 @@
 ## Curso 2025/2026
 
 ### Antonio Jesus Martinez Diaz - 2º de DAM
-### Rocio x x - 2º de DAM
+### Rocio Zuara Jiménez - 2º de DAM
 ### Lorena Barea Rot - 2º de DAM
 I.E.S Gran Capitán
 
