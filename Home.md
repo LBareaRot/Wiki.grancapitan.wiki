@@ -4,7 +4,7 @@ En esta Wiki encontrarás toda la infomación relacionada con el Proyecto Integr
 
 Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
-1. [Documentación del Proyecto](Documentación del proyecto)
+1. [Documentación del Proyecto](Documentación-del-proyecto)
 2. [Manual de Despliegue/Instalación](Manual_Despliegue)
 3. _[Manual de usuario](Manual_Usuario) Si fuera necesario_
 4. _Añade las secciones necesarias si las necesitas_
