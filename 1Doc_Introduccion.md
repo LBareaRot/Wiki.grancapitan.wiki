@@ -1,1 +1,4 @@
-_Breve introducción al problema propuesto._
+Este proyecto consiste en el desarrollo de un sistema completo de gestión de citas para un lavadero de vehículos, concebido como un proyecto integrado que pone en práctica la interconexión de múltiples tecnologías y plataformas.
+La solución permite digitalizar por completo el proceso de reserva, registro y administración de citas, ofreciendo una experiencia fluida tanto para el cliente como para el personal del establecimiento.
+
+El sistema cuenta con una arquitectura modular que incluye interfaces adaptadas a distintos entornos (web, móvil y escritorio), junto con una base de datos centralizada que garantiza la sincronización y coherencia de la información en tiempo real. Asimismo, incorpora funcionalidades avanzadas como notificaciones automáticas, control de disponibilidad, gestión de usuarios y paneles de análisis para el seguimiento operativo.
