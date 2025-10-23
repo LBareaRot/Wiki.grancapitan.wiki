@@ -9,4 +9,4 @@ Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 3. _[Manual de usuario](Manual_Usuario) Si fuera necesario_
 4. _Añade las secciones necesarias si las necesitas_
 
-Esta wiki tiene el propósito de ofrecer una guía exhaustiva y detallada sobre el Proyecto Integrado Lavadero Sepúlveda. Aquí podrás encontrar toda la documentación esencial para entender, implementar y usar esta aplicación de manera eficiente. Si tienes alguna duda o sugerencia, puedes ponerte en contacto con los desarrolladores del proyecto.
+Esta wiki tiene el propósito de ofrecer una guía exhaustiva y detallada sobre el Proyecto Integrado **Lavadero Sepúlveda**. Aquí podrás encontrar toda la documentación esencial para entender, implementar y usar esta aplicación de manera eficiente. Si tienes alguna duda o sugerencia, puedes ponerte en contacto con los desarrolladores del proyecto.
