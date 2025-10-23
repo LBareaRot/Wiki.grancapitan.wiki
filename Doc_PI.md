@@ -1,12 +1,13 @@
-# Módulo de Proyecto Integrado
-## Proyecto: _Título_
-### Curso <20xx/20xx>
 
-### _Nombre del alumno 1 - Curso_
-### _Nombre del alumno 2 - Curso_
+# Proyecto: 🚗 Sistema Integral de Reservas - Lavadero Sepúlveda
+## Curso 2025/2026
+
+### Antonio Jesus Martinez Diaz - 2º de DAM
+### Rocio x x - 2º de DAM
+### Lorena Barea Rot - 2º de DAM
+I.E.S Gran Capitán
 
 ---
-
 ## Índice de contenido
 
 1. [Introducción](1Doc_Introduccion)
