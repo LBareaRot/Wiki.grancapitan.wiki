@@ -37,12 +37,12 @@ Asimismo, permitirá al personal organizar los turnos de trabajo de forma más e
 El diseño modular del proyecto garantizará que el sistema pueda ampliarse y adaptarse a nuevas necesidades, como la integración con pasarelas de pago, control de inventario o programas de fidelización.
 La arquitectura permitirá incorporar nuevas funcionalidades sin afectar el rendimiento ni la estabilidad general del sistema.
 
-Seguridad y protección de datos
+* **Seguridad y protección de datos**
 
 Se implementarán mecanismos de autenticación segura, cifrado de contraseñas y uso de conexiones HTTPS.
 El sistema cumplirá con la normativa vigente de protección de datos (RGPD), garantizando la confidencialidad y privacidad de la información de los usuarios y del negocio.
 
-Durabilidad y facilidad de mantenimiento
+* **Durabilidad y facilidad de mantenimiento**
 
 El sistema se desarrollará siguiendo buenas prácticas de programación, utilizando tecnologías estándar y documentadas, lo que facilitará su mantenimiento a largo plazo.
 Además, se prevé una arquitectura modular y escalable que permita actualizaciones, mejoras y corrección de errores sin afectar la operatividad diaria.
