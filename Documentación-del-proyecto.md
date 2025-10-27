@@ -11,7 +11,7 @@ I.E.S Gran Capitán
 ## Índice de contenido
 
 1. [Introducción](Introduccion)
-2. [Objetivos y requisitos del proyecto](2Doc_Objetivos_Requisitos)
+2. [Objetivos y requisitos del proyecto](Objetivos:)
 3. [Estudio previo](3Doc_Estudio_previo)
    1. Estado actual
    2. Estudio de soluciones existentes
