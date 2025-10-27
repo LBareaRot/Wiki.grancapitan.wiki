@@ -12,7 +12,7 @@ I.E.S Gran Capitán
 
 1. [Introducción](Introduccion)
 2. [Objetivos y requisitos del proyecto](Objetivos)
-3. [Estudio previo](3Doc_Estudio_previo)
+3. [Estudio previo](Estudio_previo)
    1. Estado actual
    2. Estudio de soluciones existentes
 4. [Plan de trabajo](4Doc_Plan_Trabajo)
