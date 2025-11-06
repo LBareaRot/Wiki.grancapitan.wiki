@@ -66,3 +66,11 @@ Implementación: Módulo dentro de la API REST (Service Layer).
 * Lógica: La API valida las solicitudes de reserva consultando en tiempo real la MySQL Database.
 
 * Propósito: Garantizar que el slot solicitado por el cliente esté libre, considerando la duración variable del servicio según la clasificación del vehículo.
+
+### 5.2.3. Estructura de la API REST (Controladores)
+
+(CREANDO)
+
+### 5.2.4. Modelo de Datos Clave (Entidades JPA)
+
+(CREANDO)
